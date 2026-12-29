@@ -1,0 +1,134 @@
+.portal-admin {
+  width: min(1180px, 100%);
+  margin: 18px auto 48px;
+  display: grid;
+  grid-template-columns: 208px minmax(0,1fr);
+  gap: clamp(14px,2vw,28px);
+  align-items: start;
+  color: var(--text);
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.portal-admin *, .portal-admin { box-sizing: border-box }
+.portal-admin button { cursor: pointer }
+.portal-admin button:disabled { cursor: not-allowed; opacity: .55 }
+.portal-admin :is(h2,h3,h4,p) { margin: 0; line-height: 1.5 }
+.portal-admin :is(div,article,section,label,fieldset) { min-width: 0 }
+.portal-admin :is(h2,h3,h4) { color: var(--text); letter-spacing: 0 }
+.portal-admin > aside, .portal-admin .adm-page {
+  color: var(--text);
+  background-color: var(--panel-solid);
+  box-shadow: var(--shadow);
+  border-radius: 20px;
+  border: 1px solid var(--line);
+}
+.portal-admin > aside { padding: 12px }
+.portal-admin > aside nav button {
+  color: var(--muted);
+  background: transparent;
+  border: none;
+  min-height: 43px;
+  padding: 8px 12px;
+  border-radius: 11px;
+  width: 100%;
+  font: inherit;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.portal-admin > aside nav {
+  display: grid; gap: 5px;
+  position: static;
+  background: none;
+}
+.portal-admin .adm-next { margin-left: auto }
+.portal-admin > aside button:hover { color: var(--text); background: var(--accent-soft) }
+.portal-admin > aside nav button[aria-current] { color: var(--accent-text); background: var(--accent-soft); font-weight: 650 }
+.portal-admin .adm-page { padding: clamp(18px, 3vw, 32px); container: admin / inline-size }
+.portal-admin .adm-heading, .portal-admin .adm-toolbar, .portal-admin .adm-row, .portal-admin .adm-inline {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+.portal-admin .adm-heading { border-bottom: 1px solid var(--line); padding-bottom: 20px; margin-bottom: 20px }
+.portal-admin .adm-heading h2 { font-size: clamp(20px, 2.4vw, 24px); font-weight: 680 }
+.portal-admin .adm-heading p { font-size: 13px; margin-top: 4px; color: var(--muted) }
+.portal-admin .adm-heading .icon-btn { flex-shrink: 0 }
+.portal-admin .adm-content, .portal-admin .adm-stack, .portal-admin .adm-grid, .portal-admin .adm-field, .portal-admin .adm-list { display: grid; grid-template-columns: minmax(0,1fr) }
+.portal-admin .adm-content { gap: 20px }
+.portal-admin .adm-stack { gap: 18px }
+.portal-admin .adm-grid { gap: 14px 18px; grid-template-columns: 1fr 1fr }
+.portal-admin .adm-field { align-content: start; font-size: 13px; font-weight: 550; gap: 7px }
+.portal-admin .adm-field > small,.portal-admin .adm-note { font-size: 12px; color: var(--muted); font-weight: 400; overflow-wrap: anywhere }
+.portal-admin :is(input:not([type=checkbox],[type=radio],[type=file]), select, textarea) {
+  box-sizing: border-box;
+  font: inherit;
+  line-height: 1.45;
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0;
+  min-width: 0;
+  color: var(--text);
+  background-color: var(--panel-solid);
+  border: 1px solid var(--line);
+  min-height: 42px;
+  width: 100%;
+  border-radius: 10px;
+  padding: 9px 11px;
+}
+.portal-admin textarea { resize: vertical }
+.portal-admin .adm-copy :is(textarea,input[readonly]) { font: 13px/1.65 Consolas, monospace }
+.portal-admin :is(input,select,textarea):disabled { opacity: .65; background-color: var(--bg) }
+.portal-admin :is(input,select,textarea):focus-visible { outline: 2px solid var(--accent); outline-offset: 1px }
+.portal-admin input[type=checkbox] { accent-color: var(--accent); width: 16px; height: 16px; margin: 0; flex: none }
+.portal-admin .adm-stack > h3 { font-size: 16px }
+.portal-admin .adm-subtitle { border-top: 1px solid var(--line); padding-top: 17px; font-size: 15px }
+.portal-admin .adm-muted, .portal-admin .adm-hint { font-size: 13px; color: var(--muted); overflow-wrap: anywhere; line-height: 1.6 }
+.portal-admin .adm-hint { background: var(--accent-soft); color: var(--text); border-radius: 11px; padding: 12px 15px }
+.portal-admin .adm-toolbar { flex-wrap: wrap; gap: 10px }
+.portal-admin .adm-toolbar > input[type=search], .portal-admin .adm-toolbar > select { width: auto; min-width: 110px; flex: 1 1 150px }
+.portal-admin .adm-toolbar > input[type=search] { max-width: 420px }
+.portal-admin .adm-inline { flex-wrap: wrap; justify-content: flex-start; gap: 8px }
+.portal-admin .adm-check { font-size: 14px; display: inline-flex; gap: 8px; align-items: center; min-height: 36px; padding-right: 10px; overflow-wrap: anywhere }
+.portal-admin .adm-list { gap: 0 }
+.portal-admin .adm-row { padding: 16px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap }
+.portal-admin .adm-row:last-child { border: 0; padding-bottom: 0 }
+.portal-admin .adm-row:first-child { padding-top: 0 }
+.portal-admin .adm-summary { display: flex; flex: 1 1 210px; align-items: center; gap: 12px; overflow-wrap: anywhere }
+.portal-admin .adm-summary > :first-child { flex-shrink: 0 }
+.portal-admin .adm-summary h3 { font-size: 15px; font-weight: 650 }
+.portal-admin .adm-summary .adm-muted { margin-top: 4px }
+.portal-admin .adm-summary .adm-inline { gap: 5px 7px }
+.portal-admin .adm-identity { display: grid; place-items: center; width: 42px; height: 42px; flex-shrink: 0; border-radius: 14px; background: var(--accent-soft); color: var(--accent-text); font-size: 18px; font-weight: 650 }
+.portal-admin .adm-tag { font-size: 12px; font-weight: 500; padding: 2px 8px; border-radius: 7px; background: var(--accent-soft); color: var(--accent-text); white-space: nowrap }
+.portal-admin .adm-tag.attention, .portal-admin .adm-error { background: color-mix(in srgb, var(--danger) 9%, var(--panel-solid)); color: var(--danger) }
+.portal-admin .adm-tag.neutral { background: color-mix(in srgb, var(--muted) 10%, var(--panel-solid)); color: var(--muted) }
+.portal-admin .adm-actions { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 6px }
+.portal-admin .adm-actions .btn { font-size: 13px; padding: 7px 11px; min-height: 36px }
+.portal-admin .adm-actions .icon-btn { flex-shrink: 0; width: 36px; height: 36px }
+.portal-admin .adm-actions .adm-delete:hover { color: var(--danger); background-color: color-mix(in srgb, var(--danger) 10%, transparent) }
+.portal-admin .adm-empty { margin: 0; padding: 32px 16px; text-align: center; color: var(--muted); background: color-mix(in srgb, var(--muted) 5%, transparent); border-radius: 14px }
+.portal-admin .adm-error { padding: 12px 15px; border-radius: 12px; margin-bottom: 14px; overflow-wrap: anywhere; font-size: 13px }
+.portal-admin .adm-loading { animation: admin-rotate 1.5s linear infinite }
+@keyframes admin-rotate { to { transform: rotate(360deg) } }
+@media (max-width: 890px) {
+  .portal-admin { display: flex; flex-direction: column; align-items: stretch; gap: 12px; margin-top: 12px }
+  .portal-admin > aside { padding: 9px }
+  .portal-admin > aside nav { padding-top: 0; border: 0; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 5px }
+  .portal-admin > aside nav button { justify-content: center; padding: 6px 3px; gap: 5px; font-size: 13px }
+  .portal-admin .adm-next { display: none }
+}
+@media (max-width: 600px) {
+  .portal-admin > aside nav button { flex-direction: column; font-size: 12px; text-align: center }
+  .portal-admin .adm-page { padding: 16px }
+  .portal-admin .adm-grid { grid-template-columns: minmax(0,1fr) }
+  .portal-admin :is(input:not([type=checkbox],[type=radio],[type=file]),select,textarea) { font-size: 16px }
+  .portal-admin .adm-heading { padding-bottom: 14px; margin-bottom: 16px }
+}
+@container admin (max-width: 540px) {
+  .portal-admin .adm-row .adm-actions { width: 100%; justify-content: flex-start }
+  .portal-admin .adm-row .adm-summary { flex-basis: 100% }
+  .portal-admin .adm-actions .btn { min-height: 40px }
+}

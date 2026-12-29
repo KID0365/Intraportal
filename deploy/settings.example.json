@@ -1,0 +1,6 @@
+{
+  "PORTAL_TRUSTED_PROXIES": "172.18.0.1",
+  "ASPNETCORE_HTTP_PORTS": "8080",
+  "baseURL": "/portal",
+  "logLevel": "Error"
+}
